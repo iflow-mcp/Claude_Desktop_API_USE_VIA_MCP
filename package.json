@@ -1,15 +1,21 @@
 {
-  "name": "claude-api-mcp",
+  "name": "@iflow-mcp/claude-desktop-api-mcp",
   "version": "1.0.0",
   "type": "module",
+  "bin": {
+    "claude-desktop-api-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
     "dev": "mcp dev src/index.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "latest",
     "@anthropic-ai/sdk": "latest",
+    "@modelcontextprotocol/sdk": "latest",
     "typescript": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2"
   }
 }
